@@ -1,3 +1,5 @@
+<p align="right"><sub><em>Last updated on June 6, 2025 by @RAWx18</em></sub></p>
+
 # 📖 Zentoro AI — Wiki
 
 Welcome to the **Zentoro AI Wiki**, the central hub for documenting our journey, technical progress, processes, and team. This wiki is designed to **organize, plan, and track** our growth as a startup from idea to scale.
@@ -17,27 +19,26 @@ Welcome to the **Zentoro AI Wiki**, the central hub for documenting our journey,
 
 ## 🚀 Startup Timeline
 
-* ✅ **March 1, 2025** — Startup Founded
-* ✅ **Idea Brainstorming** — Identified key problems faced by founders
-* ✅ **Core Team Formation** — Ryan, Ronit, Vibhor, Parv
-* ✅ **Problem-Solution Research** — Industry feedback received
-* ✅ **Prototype Development**
-
-  * [x] Alpha Testing
-  * [x] Prototype Completed
-  * [x] Beta Version Launched
-  * ✅ **Feedback Loop**
-  * [x] Collected user and mentor feedback
-  * [x] Improved features and stability
-  * ✅ **Secured Initial Funding** — Backed by founders and early supporters
-  * ✅ **First Product Version Launch**
-  * ✅ **Accelerator Program** — Joined to refine strategy and scale
-  * ✅ **Team Expansion**
-  * ✅ **Investor Engagement** — Secured seed funding
-  * ✅ **Scaling Up** — Team growth, improved features
-  * ✅ **Continuous Improvement**
-  * ✅ **Solving More Problems** — Impacting more founders
-  * ✅ **Aiming for Unicorn Status** (someday!)
+* [x] **March 1, 2025** — Startup Founded
+* [x] **Idea Brainstorming** — Identified key problems faced by founders
+* [x] **Core Team Formation** — Ryan, Ronit, Vibhor, Parv
+* [x] **Problem-Solution Research** — Industry feedback received
+* [x] **Prototype Development**
+* [ ] Alpha Testing
+* [ ] Prototype Completed
+* [ ] Beta Version Launched
+* [ ] **Feedback Loop**
+* [ ] Collected user and mentor feedback
+* [ ] Improved features and stability
+* [ ] **Secured Initial Funding** — Backed by founders and early supporters
+* [ ] **First Product Version Launch**
+* [ ] **Accelerator Program** — Joined to refine strategy and scale
+* [ ] **Team Expansion**
+* [ ] **Investor Engagement** — Secured seed funding
+* [ ] **Scaling Up** — Team growth, improved features
+* [ ] **Continuous Improvement**
+* [ ] **Solving More Problems** — Impacting more founders
+* [ ] **Aiming for Unicorn Status** (someday!)
 
 ---
 
@@ -60,28 +61,37 @@ Welcome to the **Zentoro AI Wiki**, the central hub for documenting our journey,
 * [x] Promo Website Launched
 * [x] Workstreams Divided:
 
-  * [ ] App
-  * [ ] API
-  * [ ] AI
-  * [ ] Scripts
-  * [ ] Dataset
-  * [ ] Docs
-  * [ ] Web
-  * [ ] Mocks
+  * [x] App
+  * [x] API
+  * [x] AI
+  * [x] Scripts
+  * [x] Dataset
+  * [x] Docs
+  * [x] Web
+  * [x] Mocks
 
 ### 📌 Development Threads
 
 * [x] 3-Thread Mechanism Established:
 
   * Thread 1: AI, API, Scripts
+    * [ ] API
+    * [x] AI
+    * [x] Scripts
   * Thread 2: App, Dataset
+    * [ ] App
+    * [ ] Dataset
   * Thread 3: Web, Mocks
+    * [ ] Docs
+    * [ ] Web
+    * [ ] Mocks
+
 * [x] GitHub & Discord Setup
 
 ### 📌 Development Progress
 
-* [x] Alpha Testing (Internal QA)
-* [x] Closed Beta Testing
+* [ ] Alpha Testing (Internal QA)
+* [ ] Closed Beta Testing
 
   * [ ] Bug fixing
   * [ ] Feature adjustments
@@ -104,14 +114,14 @@ Welcome to the **Zentoro AI Wiki**, the central hub for documenting our journey,
 
 ## 👥 Team Directory
 
-| Avatar                                                                | Name               | Role                    |
-| --------------------------------------------------------------------- | ------------------ | ----------------------- |
-| ![Ryan](https://avatars.githubusercontent.com/RAWx18)                 | **Ryan**           | CEO, Founder            |
-| ![Ronit](https://avatars.githubusercontent.com/Ronit-Raj9)            | **Ronit**          | Core Member             |
-| ![Vibhor](https://avatars.githubusercontent.com/vibhor-5)             | **Vibhor**         | Core Member             |
-| ![Parv](https://avatars.githubusercontent.com/Parvm1102)              | **Parv**           | Core Member             |
-| ![Shubham Sharma](https://avatars.githubusercontent.com/28Shubh05)    | **Shubham Sharma** | App Developer           |
-| ![Gaurav Banwal](https://avatars.githubusercontent.com/Gaurav-banwal) | **Gaurav Banwal**  | App Developer (Trainee) |
+| Avatar                                                                                                             | Name               | Role                    |
+| ------------------------------------------------------------------------------------------------------------------ | ------------------ | ----------------------- |
+| <img src="https://avatars.githubusercontent.com/RAWx18" width="40" height="40" style="border-radius: 50%;">        | **Ryan**           | CEO, Founder            |
+| <img src="https://avatars.githubusercontent.com/Ronit-Raj9" width="40" height="40" style="border-radius: 50%;">    | **Ronit**          | Core Member             |
+| <img src="https://avatars.githubusercontent.com/vibhor-5" width="40" height="40" style="border-radius: 50%;">      | **Vibhor**         | Core Member             |
+| <img src="https://avatars.githubusercontent.com/Parvm1102" width="40" height="40" style="border-radius: 50%;">     | **Parv**           | Core Member             |
+| <img src="https://avatars.githubusercontent.com/28Shubh05" width="40" height="40" style="border-radius: 50%;">     | **Shubham Sharma** | App Developer           |
+| <img src="https://avatars.githubusercontent.com/Gaurav-banwal" width="40" height="40" style="border-radius: 50%;"> | **Gaurav Banwal**  | App Developer (Trainee) |
 
 ---
 
